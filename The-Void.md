@@ -1,3 +1,3 @@
-# Overview
+## Overview
 
 The Void is a hypothetical, theoretical locale, based on an abstract concept of time travel which supposes that the alteration of time can cause anomalies such as the spontaneous creation or destruction of objects, places, or people that may or may not have existed in alternate timelines. Objects that cease to exist as a result of time alteration may be cast into the void; conversely, objects created as a result of time travel may be born from the Void.
